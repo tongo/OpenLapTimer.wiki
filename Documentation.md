@@ -14,7 +14,7 @@ http://www.adafruit.com/product/1770
 
 **Software**
 
-To mix all this harware together the project use the Arduino ide (tested with 1.5.6 version) and the Adafruit library.
+To mix all this harware together the project use the Arduino ide (tested with 1.6.0 version) and the Adafruit library.
 
 GPS
 
