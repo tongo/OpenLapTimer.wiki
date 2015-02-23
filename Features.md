@@ -1,6 +1,7 @@
 OpenLapTimer is designed to:
 * log the lap time
 * log the lap count
+* log the lap delay between the best lap
 
 What have to do in future:
 * log all GPS point of each lap
