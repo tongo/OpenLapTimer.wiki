@@ -23,3 +23,7 @@ https://github.com/adafruit/Adafruit-GPS-Library
 LCD (ILI9341_due)
 
 https://github.com/marekburiak/ILI9341_due
+
+SD-Card (SdFat)
+
+https://github.com/greiman/SdFat
