@@ -29,7 +29,6 @@ SD-Card (SdFat)
 https://github.com/greiman/SdFat
 
 TouchScreen (adafruit Due version)
+To use this library on Due in my project we need to set Precision to 3 or more sample.
 
 https://github.com/adafruit/Touch-Screen-Library/tree/Due
-
-To use this library on Due in my project we need to set Precision to 3 or more sample.
