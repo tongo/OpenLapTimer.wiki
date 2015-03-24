@@ -32,3 +32,7 @@ TouchScreen (adafruit Due version)
 To use this library on Due in my project we need to set Precision to 3 or more sample.
 
 https://github.com/adafruit/Touch-Screen-Library/tree/Due
+
+ArduinoJson
+
+https://github.com/bblanchon/ArduinoJson
