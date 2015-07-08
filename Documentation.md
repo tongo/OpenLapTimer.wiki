@@ -20,7 +20,7 @@ GPS
 
 https://github.com/adafruit/Adafruit-GPS-Library
 
-LCD (ILI9341_due)
+LCD (ILI9341_due) version 0.94
 
 https://github.com/marekburiak/ILI9341_due
 
