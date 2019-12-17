@@ -6,12 +6,8 @@ The laptimer have to show the current lap time, the state of the each track’s 
 
 During the lap the time accuracy must be the tenth of a second
 
-![New GUI during driving](http://tangodev.url.ph/openlaptimer/mockup-in-funzione-new.png)
+![New GUI during driving](https://openlaptimer.tangodev.it/images/mockup-in-funzione-new.png)
 
 But at the end of each lap for 30 seconds the LCD must show the final lap time with accuracy of hundredth of a second.
 
-![New GUI at lap end](http://tangodev.url.ph/openlaptimer/mockup-fine-giro-new.png)
-
-The previous GUI:
-
-![Old GUI](http://tangodev.url.ph/openlaptimer/mockup-fine-giro-old.png)
+![New GUI at lap end](https://openlaptimer.tangodev.it/images/mockup-fine-giro-new.png)
